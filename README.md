@@ -13,7 +13,7 @@
 - 原生 JavaScript (ES6 / DOM 操作 / 事件委托)
 
 ## 🚀 在线预览
-[https://potato-novel-dp1a7thiou90.zh-cn.edgeone.cool?eo_token=ec539feb21f318237db0588c96558369&eo_time=1796209867](https://precious-tarsier-4a13ad.netlify.app)
+https://singular-haupia-592ae1.netlify.app
 
 ## 📸 项目截图
 <img width="1907" height="965" alt="image" src="<img width="1908" height="862" alt="image" src="https://github.com/user-attachments/assets/e82150b5-29ca-406b-bc95-17b4b8848a3f" />
